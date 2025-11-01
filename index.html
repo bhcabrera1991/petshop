@@ -4,64 +4,66 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>index</title>
-    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
 </head>
 <body>
+    <header  style=" border: 1px solid black; height: 100px; width: 100%;display: flex; justify-content: space-between;">
+        <div style="border: 1px solid red; width: 100px;" >
+            <img src="img/logo.jpg" width="100%" alt="">
 
-    <header class="cabecalho">
-
-        <div class="logo">
-            <img src="img/logo.jpg " height="100%"  alt="">
-
-
-        </div>
-
-        <div style="width: 180ch;">
+            
 
         </div>
-        <nav class="menu">
-            <a href="">Contato</a>
-            <a href="">Servicos</a>
-            <a href="">Missao/Visao/Valores</a>
+        <div>
+            <nav>
+                <ul class="nav justify-content-center">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="contato.html">CONTATO</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">PRODUTOS</a>
+                </li>
+               
+                </ul>
 
-        </nav>
+          
+        
+            </nav>
+        </div>
 
     </header>
 
-    <main class="corpo">
+    <main class="d-flex">
+        <div class="w-25 m-5">
+            <img src="img/veterinario.jpg" width="100%" alt="">
+            <p class="fs-1 fw-bolder text-uppercase badge text-bg-primary text-wrap">
+               serviços veterinario em geral
+            </p>
 
-        <div style="display: flex; justify-content: space-around;">
-            <div class=" legenda">
-                <h1> SERVIÇO DE VETERINARIO</h1>
-
-            </div>
-
-            <div class=" legenda">
-                 <h1> SERVIÇO DE BANHO/TOSA</h1>
-
-            </div>
-
-            <div class=" legenda">
-                 <h1> VENDAS DE PRODUTOS E RAÇÕES EM GERAL</h1>
-
-            </div>
         </div>
 
-        <div class="paiservico">
-            <div class="servico">
-            <img src="img/veterinario.jpg" height="100%" alt="">    
-            </div>
+        <div class="w-25 m-5">
+            <img src="img/banho.jpg" width="100%" alt="">
+            <p class="fs-1 fw-bolder text-uppercase badge text-bg-primary text-wrap">
+               serviço de banho, tosa e afins
+            </p>
 
-            <div class="servico">
-            <img src="img/banho.jpg" height="100%" alt="">
-            </div>
-
-            <div class="servico">
-            <img src="img/produtos.jpg" height="100%" alt="">
-            </div>
         </div>
+
+        <div class="w-25 m-5">
+            <img src="img/produtos.jpg" width="100%" alt="">
+            <p class="fs-1 fw-bolder text-uppercase badge text-bg-primary text-wrap">
+               produtos e alimentos em geral para pet
+            </p>
+        </div>
+
+
+
+
 
     </main>
+
     
 </body>
 </html>
